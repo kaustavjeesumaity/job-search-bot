@@ -1,0 +1,224 @@
+{
+  "linkedin": [
+    {
+      "title": "Software Engineer - data engineer",
+      "company": "Tech Corp",
+      "location": "San Francisco, CA",
+      "job_type": "full-time",
+      "description": "We're looking for a talented Software Engineer with expertise in data engineer. Join our innovative team and work on cutting-edge projects.",
+      "requirements": "3+ years experience with data engineer, Bachelor's degree in Computer Science or related field.",
+      "salary_range": "$120,000 - $160,000",
+      "experience_level": "mid",
+      "remote_friendly": false,
+      "url": "https://linkedin.com/jobs/demo-1",
+      "posted_date": "2025-10-19T14:06:40.922149",
+      "source": "LinkedIn",
+      "tags": [
+        "software engineer"
+      ],
+      "author": "Tech Corp Recruiter",
+      "engagement_score": 25,
+      "post_id": "linkedin_demo_1"
+    },
+    {
+      "title": "Senior data engineer Developer",
+      "company": "StartupXYZ",
+      "location": "Remote",
+      "job_type": "full-time",
+      "description": "Senior developer position working with data engineer in a fast-paced startup environment.",
+      "requirements": "5+ years data engineer experience, leadership skills, startup experience preferred.",
+      "salary_range": "$140,000 - $180,000",
+      "experience_level": "senior",
+      "remote_friendly": true,
+      "url": "https://linkedin.com/jobs/demo-2",
+      "posted_date": "2025-10-18T14:06:40.922149",
+      "source": "LinkedIn",
+      "tags": [
+        "developer",
+        "lead"
+      ],
+      "author": "StartupXYZ HR",
+      "engagement_score": 42,
+      "post_id": "linkedin_demo_2"
+    }
+  ],
+  "reddit": [
+    {
+      "title": "Roast my resume. I got no calls for last 40 days. Got no intership or job opportunity except one with lowest.",
+      "company": "Company not specified",
+      "location": "Location not specified",
+      "job_type": "full-time",
+      "description": "",
+      "requirements": "Requirements not specified",
+      "salary_range": null,
+      "experience_level": "mid",
+      "remote_friendly": false,
+      "url": "https://reddit.com/r/jobs/comments/1o4u1sq/roast_my_resume_i_got_no_calls_for_last_40_days/",
+      "posted_date": "2025-10-12T22:17:49",
+      "source": "Reddit (r/jobs)",
+      "tags": [],
+      "author": "Separate_Alarm1807",
+      "engagement_score": 27,
+      "post_id": "reddit_1o4u1sq"
+    },
+    {
+      "title": "Seeking referral for Data Engineer roles",
+      "company": "Company not specified",
+      "location": "Location not specified",
+      "job_type": "full-time",
+      "description": "Hi everyone,\n\nI'm currently looking for Data Engineer opportunities and would really appreciate any referrals or leads for open positions.\n\nhave 2.5 years of experience working as a Data Engineer at Société Générale.\n\nThanks in Advance!!",
+      "requirements": "Requirements not specified",
+      "salary_range": null,
+      "experience_level": "senior",
+      "remote_friendly": false,
+      "url": "https://reddit.com/r/remotework/comments/1o9wlqd/seeking_referral_for_data_engineer_roles/",
+      "posted_date": "2025-10-18T19:30:51",
+      "source": "Reddit (r/remotework)",
+      "tags": [
+        "lead"
+      ],
+      "author": "General-Ad-4056",
+      "engagement_score": 2,
+      "post_id": "reddit_1o9wlqd"
+    },
+    {
+      "title": "Seeking referral for Data Engineer roles",
+      "company": "Company not specified",
+      "location": "Location not specified",
+      "job_type": "full-time",
+      "description": "Hi everyone,\n\nI'm currently looking for Data Engineer opportunities and would really appreciate any referrals or leads for open positions.\n\nhave 2.5 years of experience working as a Data Engineer at Société Générale.\n\n",
+      "requirements": "Requirements not specified",
+      "salary_range": null,
+      "experience_level": "senior",
+      "remote_friendly": false,
+      "url": "https://reddit.com/r/remotework/comments/1o9wiii/seeking_referral_for_data_engineer_roles/",
+      "posted_date": "2025-10-18T19:27:14",
+      "source": "Reddit (r/remotework)",
+      "tags": [
+        "lead"
+      ],
+      "author": "General-Ad-4056",
+      "engagement_score": 2,
+      "post_id": "reddit_1o9wiii"
+    }
+  ],
+  "twitter": [
+    {
+      "title": "🚀 We're hiring a data engineer specialist!",
+      "company": "TechStartup Inc",
+      "location": "Remote",
+      "job_type": "full-time",
+      "description": "Join our team as a data engineer expert. Great benefits, flexible hours, amazing team! #hiring #remotework #techjobs",
+      "requirements": "Experience with data engineer, problem-solving skills, team player",
+      "salary_range": null,
+      "experience_level": "mid",
+      "remote_friendly": true,
+      "url": "https://twitter.com/techstartup/status/1234567890",
+      "posted_date": "2025-10-19T14:06:49.560427",
+      "source": "Twitter",
+      "tags": [],
+      "author": "@TechStartup",
+      "engagement_score": 15,
+      "post_id": "twitter_demo_1"
+    }
+  ],
+  "aggregated": [
+    {
+      "title": "Software Engineer - data engineer",
+      "company": "Tech Corp",
+      "location": "San Francisco, CA",
+      "job_type": "full-time",
+      "description": "We're looking for a talented Software Engineer with expertise in data engineer. Join our innovative team and work on cutting-edge projects.",
+      "requirements": "3+ years experience with data engineer, Bachelor's degree in Computer Science or related field.",
+      "salary_range": "$120,000 - $160,000",
+      "experience_level": "mid",
+      "remote_friendly": false,
+      "url": "https://linkedin.com/jobs/demo-1",
+      "posted_date": "2025-10-19T14:06:40.922149",
+      "source": "LinkedIn",
+      "tags": [
+        "software engineer"
+      ],
+      "author": "Tech Corp Recruiter",
+      "engagement_score": 25,
+      "post_id": "linkedin_demo_1"
+    },
+    {
+      "title": "Senior data engineer Developer",
+      "company": "StartupXYZ",
+      "location": "Remote",
+      "job_type": "full-time",
+      "description": "Senior developer position working with data engineer in a fast-paced startup environment.",
+      "requirements": "5+ years data engineer experience, leadership skills, startup experience preferred.",
+      "salary_range": "$140,000 - $180,000",
+      "experience_level": "senior",
+      "remote_friendly": true,
+      "url": "https://linkedin.com/jobs/demo-2",
+      "posted_date": "2025-10-18T14:06:40.922149",
+      "source": "LinkedIn",
+      "tags": [
+        "developer",
+        "lead"
+      ],
+      "author": "StartupXYZ HR",
+      "engagement_score": 42,
+      "post_id": "linkedin_demo_2"
+    },
+    {
+      "title": "Roast my resume. I got no calls for last 40 days. Got no intership or job opportunity except one with lowest.",
+      "company": "Company not specified",
+      "location": "Location not specified",
+      "job_type": "full-time",
+      "description": "",
+      "requirements": "Requirements not specified",
+      "salary_range": null,
+      "experience_level": "mid",
+      "remote_friendly": false,
+      "url": "https://reddit.com/r/jobs/comments/1o4u1sq/roast_my_resume_i_got_no_calls_for_last_40_days/",
+      "posted_date": "2025-10-12T22:17:49",
+      "source": "Reddit (r/jobs)",
+      "tags": [],
+      "author": "Separate_Alarm1807",
+      "engagement_score": 27,
+      "post_id": "reddit_1o4u1sq"
+    },
+    {
+      "title": "Seeking referral for Data Engineer roles",
+      "company": "Company not specified",
+      "location": "Location not specified",
+      "job_type": "full-time",
+      "description": "Hi everyone,\n\nI'm currently looking for Data Engineer opportunities and would really appreciate any referrals or leads for open positions.\n\nhave 2.5 years of experience working as a Data Engineer at Société Générale.\n\nThanks in Advance!!",
+      "requirements": "Requirements not specified",
+      "salary_range": null,
+      "experience_level": "senior",
+      "remote_friendly": false,
+      "url": "https://reddit.com/r/remotework/comments/1o9wlqd/seeking_referral_for_data_engineer_roles/",
+      "posted_date": "2025-10-18T19:30:51",
+      "source": "Reddit (r/remotework)",
+      "tags": [
+        "lead"
+      ],
+      "author": "General-Ad-4056",
+      "engagement_score": 2,
+      "post_id": "reddit_1o9wlqd"
+    },
+    {
+      "title": "🚀 We're hiring a data engineer specialist!",
+      "company": "TechStartup Inc",
+      "location": "Remote",
+      "job_type": "full-time",
+      "description": "Join our team as a data engineer expert. Great benefits, flexible hours, amazing team! #hiring #remotework #techjobs",
+      "requirements": "Experience with data engineer, problem-solving skills, team player",
+      "salary_range": null,
+      "experience_level": "mid",
+      "remote_friendly": true,
+      "url": "https://twitter.com/techstartup/status/1234567890",
+      "posted_date": "2025-10-19T14:06:49.560427",
+      "source": "Twitter",
+      "tags": [],
+      "author": "@TechStartup",
+      "engagement_score": 15,
+      "post_id": "twitter_demo_1"
+    }
+  ]
+}

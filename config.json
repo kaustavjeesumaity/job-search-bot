@@ -1,0 +1,24 @@
+{
+  "default_sources": ["reddit", "hackernews", "demo"],
+  "default_limit": 10,
+  "api_settings": {
+    "reddit": {
+      "user_agent": "PostBot/1.0 (by /u/YourUsername)",
+      "time_filter": "week",
+      "sort": "relevance"
+    },
+    "hackernews": {
+      "tags": "story"
+    }
+  },
+  "output_settings": {
+    "max_content_length": 500,
+    "max_preview_length": 200,
+    "save_format": "json",
+    "include_timestamp": true
+  },
+  "rate_limiting": {
+    "delay_between_requests": 1,
+    "max_retries": 3
+  }
+}
